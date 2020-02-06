@@ -1,1 +1,1 @@
-Welcome to the AzureRedis wiki!.
+Welcome to the AzureRedis wiki!
