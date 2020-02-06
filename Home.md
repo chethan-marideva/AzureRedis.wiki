@@ -1,3 +1,3 @@
 Welcome to the AzureRedis wiki!
 
-This is testing
+This is testing.
